@@ -1,6 +1,6 @@
 # IntRo
 
-Official PyTorch implementation of **IntRo** (KDD 2027): *Bridging Molecular Integrity and Relational Drug Roles for Drug–Drug Interaction Prediction*.
+Official PyTorch implementation of **IntRo** (KDD 2027): *Bridging Molecular Integrity and Relational Drug Roles for Drug–Drug Interaction Prediction* (DOI: 10.1145/3862868.3871261).
 
 ## Overview
 
@@ -76,15 +76,20 @@ python train.py --dataset Deng --data-root ./data \
 
 The benchmark splits under `data/` follow the transductive multi-class DDI benchmarks introduced by Deng et al. (2020) and Ryu et al. (2018).
 
-## Citation
+## Citation  
 
 If you find this repository useful, please cite:
 
 ```bibtex
 @inproceedings{qu2027intro,
-  title     = {Bridging Molecular Integrity and Relational Drug Roles for Drug--Drug Interaction Prediction},
   author    = {Qu, Yanchen and Zhang, Yijia and Cui, Hai and Duan, Meiyu and Li, Meilin and Wang, Shilong},
-  booktitle = {Proceedings of the 33rd ACM SIGKDD Conference on Knowledge Discovery and Data Mining (KDD '27)},
-  year      = {2027}
+  title     = {Bridging Molecular Integrity and Relational Drug Roles for Drug--Drug Interaction Prediction},
+  booktitle = {Proceedings of the 33rd ACM SIGKDD Conference on Knowledge Discovery and Data Mining V.1 (KDD '27)},
+  year      = {2027},
+  location  = {San Jose, CA, USA},
+  numpages  = {11},
+  publisher = {ACM},
+  address   = {New York, NY, USA},
+  doi       = {10.1145/3862868.3871261}
 }
-```
+```  

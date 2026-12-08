@@ -1,0 +1,55 @@
+{
+  "title": "IntRo: Bridging Molecular Integrity and Relational Drug Roles for Drug–Drug Interaction Prediction",
+  "upload_type": "software",
+  "access_right": "open",
+  "license": "mit",
+  "language": "eng",
+  "description": "Official PyTorch implementation and benchmark data splits for IntRo (KDD '27): Bridging Molecular Integrity and Relational Drug Roles for Drug–Drug Interaction Prediction. IntRo combines integrity-aware molecular pretraining (MADR and MSC) with relational drug role modeling via an RGCN and an Interaction Pattern Encoder (IPE) for long-tailed multi-relational drug–drug interaction prediction.",
+  "creators": [
+    {
+      "name": "Qu, Yanchen",
+      "affiliation": "Dalian Maritime University",
+      "orcid": "0009-0008-6382-7327"
+    },
+    {
+      "name": "Zhang, Yijia",
+      "affiliation": "Dalian Maritime University",
+      "orcid": "0000-0002-5843-4675"
+    },
+    {
+      "name": "Cui, Hai",
+      "affiliation": "Dalian Maritime University",
+      "orcid": "0000-0001-8207-7690"
+    },
+    {
+      "name": "Duan, Meiyu",
+      "affiliation": "Dalian Maritime University",
+      "orcid": "0000-0001-7171-2695"
+    },
+    {
+      "name": "Li, Meilin",
+      "affiliation": "Dalian Maritime University",
+      "orcid": "0009-0002-3600-3070"
+    },
+    {
+      "name": "Wang, Shilong",
+      "affiliation": "Dalian Maritime University",
+      "orcid": "0009-0000-1466-7314"
+    }
+  ],
+  "keywords": [
+    "Drug-drug interactions",
+    "graph representation learning",
+    "graph contrastive learning",
+    "multi-relational graph"
+  ],
+  "related_identifiers": [
+    {
+      "scheme": "doi",
+      "identifier": "10.1145/3862868.3871261",
+      "relation": "isSupplementTo",
+      "resource_type": "publication-conferencepaper"
+    }
+  ],
+  "notes": "Accepted to Proceedings of the 33rd ACM SIGKDD Conference on Knowledge Discovery and Data Mining V.1 (KDD '27), August 01–05, 2027, San Jose, CA, USA. Supported by the National Natural Science Foundation of China under Grant 62572089."
+}
